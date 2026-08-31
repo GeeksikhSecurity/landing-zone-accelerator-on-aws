@@ -41,11 +41,11 @@
     "ts-node": "10.7.0",
     "typescript": "4.5.2",
     "aws-cdk": "2.45.0",
-    "aws-cdk-lib": "2.45.0",
+    "aws-cdk-lib": "2.260.0",
     "constructs": "10.0.12"
   },
   "peerDependencies": {
-    "aws-cdk-lib": "2.45.0",
+    "aws-cdk-lib": "2.260.0",
     "es-lint": "8.4.1"
   },
   "jestSonar": {
@@ -56,7 +56,7 @@
   "dependencies": {
     "@types/fs-extra": "9.0.13",
     "aws-cdk": "2.45.0",
-    "aws-cdk-lib": "2.45.0",
+    "aws-cdk-lib": "2.260.0",
     "ts-node": "10.7.0"
   }
 }
